@@ -1,0 +1,14 @@
+/* বেশিরভাগ ডিজাইন Bootstrap থেকে আসে, এখানে শুধু কয়েকটি বাড়তি স্টাইল */
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+th {
+    white-space: nowrap;   /* টেবিলের হেডিং এক লাইনে রাখে */
+}
+
+.stat-number {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
